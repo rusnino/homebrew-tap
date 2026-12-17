@@ -3,33 +3,37 @@
 class Hoplens < Formula
   desc "Network diagnostics: ping, traceroute report, path MTU, DNS, WHOIS, port scan"
   homepage "https://github.com/rusnino/hoplens"
-  version "0.59.0"
+  version "0.60.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/rusnino/hoplens/releases/download/v0.59.0/hoplens-0.59.0-aarch64-apple-darwin.tar.gz"
-      sha256 "7888f207187810e2cd77c143e11a08b1eb650ed7a22669c56dbd15e7fbbd41d1"
+      url "https://github.com/rusnino/hoplens/releases/download/v0.60.0/hoplens-0.60.0-aarch64-apple-darwin.tar.gz"
+      sha256 "54aef864edc26b85cdea5838a9741ac44fe8fbfa3a15e214b0830ce25bbd3ff2"
     end
     on_intel do
-      url "https://github.com/rusnino/hoplens/releases/download/v0.59.0/hoplens-0.59.0-x86_64-apple-darwin.tar.gz"
-      sha256 "c4208cbf1651106d96f413256e9a6e44b8fae9b8e95b906acea5b4d830d29457"
+      url "https://github.com/rusnino/hoplens/releases/download/v0.60.0/hoplens-0.60.0-x86_64-apple-darwin.tar.gz"
+      sha256 "1c4878204696248e40af248e6923aa4410874e5ef5b4dedafc3df7c14102c733"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/rusnino/hoplens/releases/download/v0.59.0/hoplens-0.59.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "1affa8df33bb2eeae4f6f97cc0343d0b414e16b34341697cdb4666710ccab7a5"
+      url "https://github.com/rusnino/hoplens/releases/download/v0.60.0/hoplens-0.60.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "f701540b7aac11310c2af6add6455d47375a436bef02ac7925ad00b21c40e42e"
     end
     on_intel do
-      url "https://github.com/rusnino/hoplens/releases/download/v0.59.0/hoplens-0.59.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "40bcda0816e5cb5191a52d22fd97caad182cea69c373ef2d6d145bf6595a6dbb"
+      url "https://github.com/rusnino/hoplens/releases/download/v0.60.0/hoplens-0.60.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "dec9529b744f17a009b542c74e474e8f1c4c1af3ebfaca62404204952e9646c0"
     end
   end
 
   def install
     bin.install "hoplens"
+    man1.install Dir["man/*.1"]
+    bash_completion.install "complete/hoplens.bash" => "hoplens"
+    zsh_completion.install "complete/_hoplens"
+    fish_completion.install "complete/hoplens.fish"
   end
 
   test do
