@@ -3,28 +3,28 @@
 class Hoplens < Formula
   desc "Network diagnostics: ping, traceroute report, path MTU, DNS, WHOIS, port scan"
   homepage "https://github.com/rusnino/hoplens"
-  version "0.66.0"
+  version "0.67.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/rusnino/hoplens/releases/download/v0.66.0/hoplens-0.66.0-aarch64-apple-darwin.tar.gz"
-      sha256 "9b78143a43820f4ef18f171cddb0db9997de7f22ad0d983883eb8a235e862412"
+      url "https://github.com/rusnino/hoplens/releases/download/v0.67.0/hoplens-0.67.0-aarch64-apple-darwin.tar.gz"
+      sha256 "10af00c657c8cf4c15704d2912b826bfce25951edaf03357c7a5bab925509d3a"
     end
     on_intel do
-      url "https://github.com/rusnino/hoplens/releases/download/v0.66.0/hoplens-0.66.0-x86_64-apple-darwin.tar.gz"
-      sha256 "ecb869be02e5653694d67daa048235edd3b8296affb4d55110330d6e0be00872"
+      url "https://github.com/rusnino/hoplens/releases/download/v0.67.0/hoplens-0.67.0-x86_64-apple-darwin.tar.gz"
+      sha256 "ea96c7709d4f44571a2e9f9730d9eb6d82899c3b0f9f6792d62d151cf6c6bc68"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/rusnino/hoplens/releases/download/v0.66.0/hoplens-0.66.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "673b5351a7bf749dd8cae9242280fc8b945da548d40e944d8eddae7ac39881b8"
+      url "https://github.com/rusnino/hoplens/releases/download/v0.67.0/hoplens-0.67.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "91e7f89bb01289fb233ae38678c06e07780b41248e95f467c8d33f702ce81c70"
     end
     on_intel do
-      url "https://github.com/rusnino/hoplens/releases/download/v0.66.0/hoplens-0.66.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "baef27211abcb0120c32291b71994032dd353a4fac2926dbd85d9524a2d06589"
+      url "https://github.com/rusnino/hoplens/releases/download/v0.67.0/hoplens-0.67.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "f86b49b300bb9cf1b11d98f3dd09f4d638f8d9cbd0c4c92ef167c81ac9a3ff23"
     end
   end
 
